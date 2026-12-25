@@ -1,0 +1,121 @@
+/* ==========================================================================
+   Travel template — identity styles (standalone Base child)
+   Ported from the legacy microweber-templates/travel design.
+   Palette: warm sunset / sand (primary #f4a261, accent #e76f51).
+   All rules scoped under body.Travel so they never leak into the panel.
+   ========================================================================== */
+
+body.Travel {
+    font-family: var(--mw-font-family-sans-serif, "Jost", sans-serif);
+    font-size: var(--mw-body-font-size, 16px);
+    line-height: var(--mw-line-height, 1.5);
+    color: var(--mw-body-color, #000000);
+    background-color: var(--mw-background-color, #ffffff);
+}
+
+body.Travel h1,
+body.Travel h2,
+body.Travel h3,
+body.Travel h4,
+body.Travel h5,
+body.Travel h6 {
+    font-family: var(--mw-font-family-sans-serif, "Jost", sans-serif);
+    color: var(--mw-heading-color, #000000);
+}
+
+body.Travel a {
+    color: var(--mw-link-color, #f4a261);
+    text-decoration: none;
+}
+
+body.Travel a:hover {
+    color: var(--mw-btn-background-hover-color, #e76f51);
+}
+
+/* --- Header / footer wrappers ------------------------------------------- */
+body.Travel .travel-header {
+    background-color: var(--mw-header-background-color, #ffffff);
+}
+
+body.Travel .travel-header .navigation-holder.mw-header-sticky-nav {
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+}
+
+body.Travel .travel-footer {
+    background-color: var(--mw-footer-background-color, #ffffff);
+    color: var(--mw-footer-text-color, #000000);
+}
+
+/* Keep the editable main region tall enough to drop content into. */
+body.Travel .edit.main-content {
+    min-height: 200px;
+}
+
+/* --- Pill buttons (legacy identity: rounded, sunset fill) --------------- */
+body.Travel .btn-primary {
+    --bs-btn-bg: var(--mw-btn-background-color, #f4a261);
+    --bs-btn-border-color: var(--mw-btn-border-color, #f4a261);
+    --bs-btn-hover-bg: var(--mw-btn-background-hover-color, #e76f51);
+    --bs-btn-hover-border-color: var(--mw-btn-background-hover-color, #e76f51);
+    --bs-btn-color: var(--mw-btn-text-color, #ffffff);
+    --bs-btn-hover-color: var(--mw-btn-text-hover-color, #ffffff);
+    border-radius: var(--mw-btn-border-radius, 33px);
+}
+
+body.Travel .btn-outline-primary {
+    --bs-btn-color: var(--mw-btn-outline-text-color, #f4a261);
+    --bs-btn-border-color: var(--mw-btn-outline-border-color, #f4a261);
+    --bs-btn-hover-bg: var(--mw-btn-outline-background-hover-color, #f4a261);
+    --bs-btn-hover-color: var(--mw-btn-outline-text-hover-color, #ffffff);
+    border-radius: var(--mw-btn-border-radius, 33px);
+}
+
+/* --- Gallery "cube" wrapper (used by gallery skins) --------------------- */
+body.Travel .cube-wrapper {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+body.Travel .cube-wrapper img {
+    position: relative;
+    inset: 0;
+    margin: auto;
+    height: 100% !important;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+@media (min-width: 500px) {
+    body.Travel .cube-wrapper {
+        margin-bottom: 15px;
+    }
+}
+
+/* --- Footer menu helpers (legacy footer skins) ------------------------- */
+body.Travel .footer-19-menu ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    margin-bottom: 0;
+}
+
+body.Travel .footer-19-menu ul li a:first-child {
+    padding-left: 0;
+}
+
+/* --- Back-to-top button ------------------------------------------------- */
+body.Travel #to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 1040;
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+}

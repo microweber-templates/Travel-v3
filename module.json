@@ -1,0 +1,11 @@
+{
+    "name": "Travel",
+    "alias": "travel",
+    "description": "Travel \u2014 a standalone child of the Base template.",
+    "keywords": [],
+    "priority": 100,
+    "providers": [
+        "Templates\\Travel\\Providers\\TravelTemplateServiceProvider"
+    ],
+    "files": []
+}
